@@ -1,36 +1,39 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>site de venda</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nintendo 64 - Loja</title>
+  <link rel="stylesheet" href="./style/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <h1>vendas</h1>
-    
-        <nav>
-            <ul>
-                <li>
-                    <a href="./pages/produto.html">Ir para pagina do Nintendo 64</a>
-                </li>
-                <li></li>  
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <section id="p1">
-            <div>
-                <img src="./img/tvtubo.png" alt="TV de tubo">
-                <h2>TV de tubo</h2>
-                <p>Preço: R$1199,99</p>
-            </div>
-        </section>
-        <section id="p2">
-            <img src="./img/R.png" alt="Celular da Nokia">
-                <h2>Celular da Nokia</h2>
-                <p>Preço: R$378,99</p>
-        </section>
-    </main>
+  <header class="header">
+    <h1 class="logo">Mini Amazon</h1>
+    <nav class="menu">
+      <ul class="menu-lista">
+        <li><a href="index.html" class="inicio">Início</a></li>
+        <li><a href="./pages/produto.html" class="inicio">Produto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="conteudo">
+    <section class="vitrine">
+      <h2 class="subtitulo">Destaque da Semana</h2>
+      <div class="produto-card">
+        <img src="./img/N64-Console-Set.png" alt="Nintendo 64" class="imagem">
+        <div>
+          <h3>Nintendo 64 Original</h3>
+          <p>Reviva a nostalgia com o console que marcou gerações!</p>
+          <p><a href="./pages/produto.html" class="link">Ver detalhes</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>2025 Mini Amazon</p>
+  </footer>
 </body>
 </html>
